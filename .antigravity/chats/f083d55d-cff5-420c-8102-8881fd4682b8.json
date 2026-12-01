@@ -28,6 +28,18 @@
       "created_at": "2026-12-01T22:50:59.303Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "2c0b82d1-c38b-4739-9e57-a321e49af3d0",
+      "role": "user",
+      "content": "cari di repository saya di github yang valentine",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-01T22:53:51.473Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
